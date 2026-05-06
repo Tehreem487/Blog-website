@@ -1,0 +1,165 @@
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  background: radial-gradient(circle at top left, #e9d5ff, #ddd6fe, #c4b5fd, #a78bfa);
+  color: #1f2937;
+}
+
+/* ================= Layout ================= */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 24px;
+}
+
+/* ================= Headings ================= */
+h1, h2, h3 {
+  color: #111827;
+  margin-bottom: 10px;
+  letter-spacing: 0.3px;
+}
+
+/* ================= Text ================= */
+p {
+  color: #374151;
+  line-height: 1.7;
+}
+
+strong {
+  color: #7c3aed;
+}
+
+/* ================= Links ================= */
+a {
+  color: #8b5cf6;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+a:hover {
+  color: #6d28d9;
+  text-decoration: underline;
+}
+
+/* ================= INPUTS ================= */
+input,
+textarea {
+  display: block;
+  margin: 12px 0;
+  padding: 12px 14px;
+  width: 100%;
+  max-width: 450px;
+
+  border: 1px solid rgba(139, 92, 246, 0.25);
+  border-radius: 12px;
+
+  outline: none;
+  background: rgba(255, 255, 255, 0.7);
+  color: #111827;
+
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 20px rgba(139, 92, 246, 0.10);
+
+  transition: all 0.25s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.25);
+}
+
+
+/* ================= BUTTONS ================= */
+button {
+  background: #0a1a3a !important;
+  color: white !important;
+  border: none !important;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+button:hover {
+  background: #102a56 !important;
+  transform: translateY(-2px);
+}
+
+/* ================= CARD ================= */
+.card {
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(139, 92, 246, 0.15);
+
+  padding: 18px;
+  margin: 15px 0;
+  border-radius: 16px;
+
+  backdrop-filter: blur(14px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(139, 92, 246, 0.20);
+}
+
+/* Card text */
+.card h3 {
+  color: #7c3aed;
+}
+
+.card p {
+  color: #4b5563;
+}
+
+/* ================= TITLE / CONTENT ================= */
+.title {
+  color: #7c3aed;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.content {
+  color: #4b5563;
+}
+
+/* ================= HIGHLIGHT ================= */
+.highlight {
+  color: #8b5cf6;
+  font-weight: 600;
+}
+
+/* ================= NAVBAR ================= */
+nav {
+  background: rgba(58, 6, 59, 0.55);
+  backdrop-filter: blur(14px);
+
+  border-bottom: 1px solid rgba(139, 92, 246, 0.15);
+  padding: 14px 20px;
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* ================= FORM ================= */
+.form-box {
+  background: rgba(255, 255, 255, 0.65);
+  padding: 20px;
+
+  border-radius: 16px;
+  border: 1px solid rgba(139, 92, 246, 0.15);
+
+  max-width: 500px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* ================= GLOBAL ANIMATION ================= */
+* {
+  transition: all 0.25s ease-in-out;
+}
